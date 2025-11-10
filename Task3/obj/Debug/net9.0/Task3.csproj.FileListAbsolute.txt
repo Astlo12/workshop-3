@@ -1,0 +1,14 @@
+D:\WorkShop 3\task3\bin\Debug\net9.0\Task3.exe
+D:\WorkShop 3\task3\bin\Debug\net9.0\Task3.deps.json
+D:\WorkShop 3\task3\bin\Debug\net9.0\Task3.runtimeconfig.json
+D:\WorkShop 3\task3\bin\Debug\net9.0\Task3.dll
+D:\WorkShop 3\task3\bin\Debug\net9.0\Task3.pdb
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.GeneratedMSBuildEditorConfig.editorconfig
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.AssemblyInfoInputs.cache
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.AssemblyInfo.cs
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.csproj.CoreCompileInputs.cache
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.dll
+D:\WorkShop 3\task3\obj\Debug\net9.0\refint\Task3.dll
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.pdb
+D:\WorkShop 3\task3\obj\Debug\net9.0\Task3.genruntimeconfig.cache
+D:\WorkShop 3\task3\obj\Debug\net9.0\ref\Task3.dll
